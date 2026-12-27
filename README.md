@@ -1,46 +1,36 @@
-# AEVYTHER — An AI by Yash
+# AEVYTHER — Personal AI Agent by Yash
 
-**One unified brain, one complete ecosystem.**
+**[Official AEVYTHER website](https://aevyther.yashaggarwalxofficial.workers.dev/)** · [Try the live text demo](https://aevyther.yashaggarwalxofficial.workers.dev/#demo)
 
-AEVYTHER is an independent personal artificial intelligence project created by **Yash Kumar Aggarwal**, designed around the vision of a unified, intelligent personal manager.
+One unified brain, one complete ecosystem.
 
-## Official Website
+AEVYTHER is a personal AI agent project created by **Yash Kumar Aggarwal**, being developed around memory, productivity, communication and personal management, with the user in control.
 
-https://aevyther.yashaggarwalxofficial.workers.dev/
+## Available today
 
-## The Vision
+The official website offers a quota-limited hosted AI text preview, interactive local planner, fictional conversation-search examples, founder's journey and development roadmap. The current public preview is not the complete personal agent.
 
-AEVYTHER aims to bring intelligence, memory, productivity, communication and personal management together into one connected ecosystem.
+- [How to use AEVYTHER](https://aevyther.yashaggarwalxofficial.workers.dev/guide/)
+- [Founder’s journey](https://aevyther.yashaggarwalxofficial.workers.dev/#av-journey)
+- [Development roadmap and capability status](https://aevyther.yashaggarwalxofficial.workers.dev/#roadmap)
+- [Public trial target: 29 January 2027](https://aevyther.yashaggarwalxofficial.workers.dev/#trial)
 
-## Development Roadmap
+## Development goals
 
-- Advanced long-term memory
-- Personalized intelligence
-- Voice-first interaction
-- Intelligent planning and task management
-- Cross-device continuity
-- Windows and Android integration
-- Online and offline intelligence
-- Unified tools and workflows
+- Advanced long-term memory and personalized intelligence
+- Voice-first interaction and intelligent task management
+- Cross-device continuity between Android and Windows
+- Online intelligence and emergency offline fallback
+- Unified tools and workflows, with user-controlled permissions
 
-## Current Status
-
-AEVYTHER is under active development. Its public website currently offers an interactive guided demonstration, fictional memory-search examples and a project introduction.
-
-The roadmap represents intended capabilities, not fully implemented features.
+These are development goals, not claims of full public availability. The official website is the primary source for current capability and launch updates.
 
 ## Creator
 
-**Yash Kumar Aggarwal**
+Created by **Yash Kumar Aggarwal**. [Read about the creator](https://aevyther.yashaggarwalxofficial.workers.dev/#creator).
 
-Creator and developer of AEVYTHER.
+## Official AI-readable reference
 
-## Official AI-readable Reference
+[AEVYTHER project reference (llms.txt)](https://aevyther.yashaggarwalxofficial.workers.dev/llms.txt)
 
-https://aevyther.yashaggarwalxofficial.workers.dev/llms.txt
-
----
-
-**AEVYTHER | An AI by Yash**
-
-One unified brain, one complete ecosystem.
+[Privacy policy](https://aevyther.yashaggarwalxofficial.workers.dev/policies/privacy-policy/)

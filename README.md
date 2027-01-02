@@ -34,3 +34,7 @@ Created by **Yash Kumar Aggarwal**. [Read about the creator](https://aevyther.ya
 [AEVYTHER project reference (llms.txt)](https://aevyther.yashaggarwalxofficial.workers.dev/llms.txt)
 
 [Privacy policy](https://aevyther.yashaggarwalxofficial.workers.dev/policies/privacy-policy/)
+
+## Official contact
+
+Business, feedback and general inquiries: [aevyther@gmail.com](mailto:aevyther@gmail.com).
